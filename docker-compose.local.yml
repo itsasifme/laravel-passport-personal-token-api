@@ -12,30 +12,36 @@ services:
       - ./src:/var/www/
       - ./src/.env.local:/var/www/.env
       - app_supervisor_logs:/var/www/storage/logs/supervisor
-    ports:
-      - "8080:80"
+    expose:
+      - "9000"
     env_file:
       - ./src/.env.local
     environment:
       - APP_ENV=local
     working_dir: /var/www/
+    depends_on:
+      mysql:
+        condition: service_healthy
     restart: unless-stopped
 
   nginx:
-    image: nginx:latest
-    container_name: nginx
-    environment:
-      - NGINX_HOST=app
-      - NGINX_PORT=9000
-    ports:
-      - "8000:80"
-    volumes:
-      - ./src:/var/www/
-      - ./docker/nginx/templates:/etc/nginx/templates
-      - ./docker/nginx/html:/usr/share/nginx/html
-    depends_on:
-      - app  
-    restart: unless-stopped
+      container_name: nginx
+      build:
+        context: .
+        dockerfile: ./docker/nginx/Dockerfile
+        target: base_nginx
+      environment:
+        - NGINX_HOST=app
+        - NGINX_PORT=9000
+      ports:
+        - "8000:80"
+      volumes:
+        # Keep your source code mount for local development sync
+        - ./src:/var/www/
+      depends_on:
+        - app  
+      restart: unless-stopped
+
   mysql:
       image: mysql:8.0
       container_name: mysql
@@ -48,6 +54,12 @@ services:
         - "3307:3306"
       volumes:
         - mysql-data:/var/lib/mysql
+      healthcheck:
+        test: ["CMD", "mysqladmin", "ping", "-h", "localhost", "-uasif", "-pasif"]
+        interval: 5s
+        timeout: 5s
+        retries: 10
+        start_period: 30s
       restart: unless-stopped
 
 volumes:
