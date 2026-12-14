@@ -1,4 +1,4 @@
-name: Tests with PHPUnit
+name: Tests
 
 on:
   push:
