@@ -305,9 +305,3 @@ We welcome contributions\! 🙏 Please ensure your pull requests meet the follow
   - Adhere to **100% PSR-12** standards. ✅
   - Include comprehensive tests to maintain **100% test coverage**. ✅🧪
   - Ensure all **GitHub Actions** workflows pass successfully. 🚦
-
------
-
-## 📜 License
-
-This project is open-sourced software licensed under the **MIT license**. 📄
