@@ -194,7 +194,17 @@ These routes require both a valid token and a specific role.
   - Docker and Docker Compose 🐳
   - Git 🐙
 
-### 🛠️ Installation Steps
+### ⚡ Quick Setup
+
+```bash
+git clone https://github.com/itsasifme/laravel-passport-personal-token-api.git
+cd laravel-passport-personal-token-api
+./setup.sh
+```
+
+The script starts the local containers, waits for the migrations, then sets up Passport with a personal access client. On Windows, run it from Git Bash.
+
+### 🛠️ Installation Steps (by hand)
 
 1.  **Clone the repository:**
 
