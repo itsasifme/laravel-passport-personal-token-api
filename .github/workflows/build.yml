@@ -1,4 +1,4 @@
-name: Build, Push & Update Manifests
+name: Build and Deploy
 
 # Manual deployment workflow - images tagged with SHA only (no 'latest')
 
