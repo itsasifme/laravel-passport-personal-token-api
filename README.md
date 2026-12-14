@@ -1,6 +1,22 @@
 <div align="center">
-    <h1>Laravel 12 API Auth System with Passport 🔑</h1>
+
+# laravel-passport-personal-token-api
+
+Laravel 12 REST API built with Passport personal tokens, with roles, Kubernetes deploys and PHPUnit tests.
+
+[![Tests](https://github.com/itsasifme/laravel-passport-personal-token-api/actions/workflows/tests.yml/badge.svg)](https://github.com/itsasifme/laravel-passport-personal-token-api/actions/workflows/tests.yml)
+[![License: MIT](https://img.shields.io/badge/License-MIT-green.svg)](LICENSE)
+![Laravel](https://img.shields.io/badge/Laravel-12-FF2D20?logo=laravel&logoColor=white)
+![PHP](https://img.shields.io/badge/PHP-8.2-777BB4?logo=php&logoColor=white)
+![Passport](https://img.shields.io/badge/Passport-13-FF2D20?logo=laravel&logoColor=white)
+![Docker](https://img.shields.io/badge/Docker-2496ED?logo=docker&logoColor=white)
+![Kubernetes](https://img.shields.io/badge/Kubernetes-326CE5?logo=kubernetes&logoColor=white)
+![Static analysis: Larastan](https://img.shields.io/badge/static%20analysis-Larastan-2A5EA7)
+![Code style: PHP-CS-Fixer](https://img.shields.io/badge/code%20style-PHP--CS--Fixer-4F5D95)
+
 </div>
+
+---
 
 This project is a robust API system built on **Laravel 12** that uses **Laravel Passport** for OAuth2 and personal access token-based authentication. It follows a monorepo folder structure 📂 and includes a comprehensive Docker setup 🐳 for **local (dev)**, **staging**, and **production** environments, plus a **Kubernetes (Kustomize)** setup ☸️ — including a `kind` overlay for running the whole stack on a local cluster. A GitHub Actions pipeline gates every deploy on tests, code style, static analysis, and migration checks before building and pushing images. The codebase is held to the highest standards, with **100% PSR-12** compliance ✅ and **100% test coverage** ✅ using PHPUnit 🧪.
 
