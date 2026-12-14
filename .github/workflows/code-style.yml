@@ -1,4 +1,4 @@
-name: Code Style with PHP CS Fixer
+name: Code Style
 
 on:
   push:
@@ -9,6 +9,7 @@ on:
 
 jobs:
   php-cs-fixer:
+    name: PHP-CS-Fixer
     runs-on: ubuntu-latest
 
     steps:
