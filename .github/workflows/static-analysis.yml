@@ -1,4 +1,4 @@
-name: Static Analysis with Larastan
+name: Static Analysis
 
 on:
   push:
@@ -9,6 +9,7 @@ on:
 
 jobs:
   larastan:
+    name: Larastan
     runs-on: ubuntu-latest
 
     steps:
