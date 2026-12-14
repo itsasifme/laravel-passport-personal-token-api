@@ -55,7 +55,7 @@ This project follows a monorepo structure with a clear and logical directory lay
  ┃ ┃ ┣ 📜code-style.yml
  ┃ ┃ ┣ 📜static-analysis.yml
  ┃ ┃ ┣ 📜tests.yml
- ┃ ┃ ┗ 📜verify-migrations.yml
+ ┃ ┃ ┗ 📜migrations.yml
  ┣ 📂.vscode
  ┃ ┗ 📜launch.json
  ┣ 📂docker
