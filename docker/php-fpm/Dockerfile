@@ -25,7 +25,7 @@
 # at runtime so no COPY of src/ is needed here.
 FROM php:8.2.0-fpm AS development_base_php
 
-LABEL maintainer="Md. Asif Rahman"
+LABEL maintainer="Md Asif Rahman"
 
 # Build arguments: non-root user name and UID (passed from docker-compose build args).
 ARG user

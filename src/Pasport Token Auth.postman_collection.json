@@ -303,7 +303,7 @@
 								"header": [],
 								"body": {
 									"mode": "raw",
-									"raw": "{\r\n    \"name\": \"Md. Asif Rahman\",\r\n    \"email\": \"e13.asifrahman@gmail.com\",\r\n    \"password\": \"password\",\r\n    \"password_confirmation\": \"password\",\r\n    \"roles\": [\"admin\"]\r\n\r\n}",
+									"raw": "{\r\n    \"name\": \"Md Asif Rahman\",\r\n    \"email\": \"e13.asifrahman@gmail.com\",\r\n    \"password\": \"password\",\r\n    \"password_confirmation\": \"password\",\r\n    \"roles\": [\"admin\"]\r\n\r\n}",
 									"options": {
 										"raw": {
 											"language": "json"
@@ -433,7 +433,7 @@
 								"header": [],
 								"body": {
 									"mode": "raw",
-									"raw": "{\r\n    \"name\": \"Md. Asif Rahman\",\r\n    \"email\": \"e13.asifrahman@gmail.com\",\r\n    \"password\": \"password\",\r\n    \"password_confirmation\": \"password\",\r\n    \"roles\": [\"admin\"]\r\n\r\n}",
+									"raw": "{\r\n    \"name\": \"Md Asif Rahman\",\r\n    \"email\": \"e13.asifrahman@gmail.com\",\r\n    \"password\": \"password\",\r\n    \"password_confirmation\": \"password\",\r\n    \"roles\": [\"admin\"]\r\n\r\n}",
 									"options": {
 										"raw": {
 											"language": "json"
@@ -866,7 +866,7 @@
 								}
 							],
 							"cookie": [],
-							"body": "{\n    \"status\": true,\n    \"message\": \"Login successful.\",\n    \"data\": {\n        \"access_token\": \"1|Xlv4R64ryRHGQeijurMqObH60XXTjr70UxnKs3vQ46c2b6dc\",\n        \"token_type\": \"Bearer\",\n        \"expires_in\": 2592000,\n        \"user\": {\n            \"id\": 1,\n            \"name\": \"Md. Asif Rahman\",\n            \"email\": \"asifrahman@gmail.com\",\n            \"role_names\": [\n                \"Super Admin\"\n            ]\n        }\n    }\n}"
+							"body": "{\n    \"status\": true,\n    \"message\": \"Login successful.\",\n    \"data\": {\n        \"access_token\": \"1|Xlv4R64ryRHGQeijurMqObH60XXTjr70UxnKs3vQ46c2b6dc\",\n        \"token_type\": \"Bearer\",\n        \"expires_in\": 2592000,\n        \"user\": {\n            \"id\": 1,\n            \"name\": \"Md Asif Rahman\",\n            \"email\": \"asifrahman@gmail.com\",\n            \"role_names\": [\n                \"Super Admin\"\n            ]\n        }\n    }\n}"
 						},
 						{
 							"name": "Invalid credentials",

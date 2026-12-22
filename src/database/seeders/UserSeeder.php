@@ -15,7 +15,7 @@ class UserSeeder extends Seeder
     {
           // Create the first user
         User::factory()->create([
-            'name' => 'Md. Asif Rahman',
+            'name' => 'Md Asif Rahman',
             'email' => 'asifrahman@gmail.com',
         ]);
 
